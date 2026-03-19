@@ -1,2 +1,3 @@
-# open-video-platform-xbvd
-A video hosting platform for modern development workflows
+# Open Video Platform Xbvd
+
+A video hosting platform for modern development workflows.
